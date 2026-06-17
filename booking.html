@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Descriptive Page Title & Meta Tags for SEO -->
+    <title>Book Your Session | Steele Fit Elite Coaching</title>
+    <meta name="description" content="Take the first step towards your physical transformation. Submit your biological metrics and contact details to book an elite personal training session with Coach Marcus Steele.">
+    <!-- Link to Custom Premium Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- 1. FLOATING GLASS NAVIGATION HEADER -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav-container">
+                <!-- Branding Logo -->
+                <a href="index.html" class="logo" id="nav-logo">
+                    <div class="logo-icon"></div>
+                    STEELE<span>FIT</span>
+                </a>
+                
+                <!-- Main Navigation Links -->
+                <ul class="nav-menu">
+                    <li><a href="index.html#about" class="nav-link">About</a></li>
+                    <li><a href="index.html#services" class="nav-link">Services</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <!-- Back Home Button -->
+                <div class="nav-cta">
+                    <a href="index.html" class="btn btn-secondary" style="padding: 10px 20px; font-size: 0.85rem;">Back to Home</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. CENTURED BOOKING SECTION & FORM -->
+        <section class="booking-section">
+            <div class="container">
+                <div class="booking-form-card">
+                    <!-- Glassmorphism Form Header -->
+                    <div class="booking-header">
+                        <span class="booking-subtitle">Begin Your Journey</span>
+                        <h1 class="booking-title text-gradient">BOOK YOUR SESSION</h1>
+                        <p class="booking-description">
+                            Provide your body metrics and details below. Coach Marcus will review your profile to custom engineer your initial consultation.
+                        </p>
+                    </div>
+
+                    <!-- Client Profile Intake Form -->
+                    <form action="#" method="POST" id="booking-intake-form">
+                        <div class="form-grid">
+                            
+                            <!-- Full Name (Spans 2 columns on desktop) -->
+                            <div class="form-group form-col-span-2">
+                                <label for="fullname" class="form-label">Full Name</label>
+                                <div class="input-wrapper">
+                                    <input type="text" 
+                                           id="fullname" 
+                                           name="fullname" 
+                                           class="form-input" 
+                                           placeholder="e.g., Marcus Aurelius" 
+                                           required>
+                                </div>
+                            </div>
+
+                            <!-- Email Address -->
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address</label>
+                                <div class="input-wrapper">
+                                    <input type="email" 
+                                           id="email" 
+                                           name="email" 
+                                           class="form-input" 
+                                           placeholder="e.g., marcus@rome.com" 
+                                           required>
+                                </div>
+                            </div>
+
+                            <!-- Phone Number -->
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number</label>
+                                <div class="input-wrapper">
+                                    <input type="tel" 
+                                           id="phone" 
+                                           name="phone" 
+                                           class="form-input" 
+                                           placeholder="e.g., +1 (555) 000-0000" 
+                                           required>
+                                </div>
+                            </div>
+
+                            <!-- Age -->
+                            <div class="form-group">
+                                <label for="age" class="form-label">Age</label>
+                                <div class="input-wrapper">
+                                    <input type="number" 
+                                           id="age" 
+                                           name="age" 
+                                           min="12" 
+                                           max="100" 
+                                           class="form-input" 
+                                           placeholder="e.g., 28" 
+                                           required>
+                                </div>
+                            </div>
+
+                            <!-- Weight in KG with inline absolute unit marker -->
+                            <div class="form-group">
+                                <label for="weight" class="form-label">Current Weight</label>
+                                <div class="input-wrapper">
+                                    <input type="number" 
+                                           id="weight" 
+                                           name="weight" 
+                                           min="30" 
+                                           max="250" 
+                                           step="0.1"
+                                           class="form-input form-input-with-unit" 
+                                           placeholder="e.g., 82.5" 
+                                           required>
+                                    <span class="input-unit">kg</span>
+                                </div>
+                            </div>
+
+                            <!-- Height in CM with inline absolute unit marker -->
+                            <div class="form-group">
+                                <label for="height" class="form-label">Height</label>
+                                <div class="input-wrapper">
+                                    <input type="number" 
+                                           id="height" 
+                                           name="height" 
+                                           min="100" 
+                                           max="250" 
+                                           class="form-input form-input-with-unit" 
+                                           placeholder="e.g., 185" 
+                                           required>
+                                    <span class="input-unit">cm</span>
+                                </div>
+                            </div>
+
+                            <!-- Secondary Bio Focus Dropdown for better UI feel -->
+                            <div class="form-group">
+                                <label for="goal" class="form-label">Primary Fitness Goal</label>
+                                <div class="input-wrapper">
+                                    <!-- Styled modern native select dropdown -->
+                                    <select id="goal" name="goal" class="form-input" style="appearance: none; -webkit-appearance: none; background-image: url('data:image/svg+xml;utf8,<svg fill=%22%23ff4c29%22 height=%2224%22 viewBox=%220 0 24 24%22 width=%2224%22 xmlns=%22http://www.w3.org/2000/svg%22><path d=%22M7 10l5 5 5-5z%22/><path d=%22M0 0h24v24H0z%22 fill=%22none%22/></svg>'); background-repeat: no-repeat; background-position: right 14px center;" required>
+                                        <option value="" disabled selected hidden>Select your path</option>
+                                        <option value="weight-loss">Weight Loss & Shredding</option>
+                                        <option value="muscle-gain">Muscle Gain & Strength</option>
+                                        <option value="diet-plan">Nutrition & Lifestyle optimization</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Form Submit Container -->
+                        <div class="form-submit-box">
+                            <button type="submit" class="btn btn-primary" id="form-submit-btn">
+                                Submit Biometrics & Book
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 3. FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    STEELE<span>FIT</span>
+                </div>
+                <p class="copyright">
+                    &copy; 2026 Steele Fit. All rights reserved. Designed for elite athletes. Coach Marcus Steele.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
